@@ -70,4 +70,8 @@ or run the list of 50 companies
 ```
 python main.py --input companies_50.txt --output founders.json
 ```
+add the --verbose flag to print progress logs (useful for tracking how each company is being processed)
+```
+python main.py --input companies.txt --output founders.json --verbose
+```
 The first time the script runs, `transformers` will automatically download the model (about 850 MB for flan-t5-base).
