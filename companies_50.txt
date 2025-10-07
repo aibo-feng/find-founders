@@ -1,0 +1,50 @@
+Airbnb
+Dropbox
+Stripe
+Coinbase
+Robinhood
+Slack
+Notion
+Instacart
+Perplexity
+Cluely
+Databricks
+Snowflake
+Cognition
+Observe Inc
+LangChain
+Mistral AI
+Doordash
+Nuro
+Verkada
+Bumble
+Anthropic
+Cohere
+Hugging Face
+HashiCorp
+Vercel
+Cockroach Labs
+Plaid
+Ramp
+Chime
+Figma
+Waymo
+Cruise
+Rivian
+Carbon Robotics
+Zoox
+Trello
+Supabase
+Docker
+Uber
+Lyft
+Pinecone
+Statsig
+Glean
+Base Power
+Apex
+Ambience Healthcare
+Vanta
+Whatnot
+Replit
+Rubrik

@@ -1,0 +1,6 @@
+transformers
+ddgs
+requests
+beautifulsoup4
+lxml
+sentencepiece
