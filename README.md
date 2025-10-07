@@ -1,4 +1,4 @@
-# Founder Finder
+# Find Founders
 
 This script finds founder/co-founder names for a list of companies using open-source tools and a local LLM.
 **This tool requires a working `transformers` installation and a backend (PyTorch or TensorFlow). See setup below.**
